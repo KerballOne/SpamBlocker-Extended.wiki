@@ -6,5 +6,6 @@ SpamBlocker Extended blocks spam calls, SMS, and notifications. It started as a 
 
 - [Core Features](Core-Features): Basic Rules, Number/Text Rules, Push Alert, SMS Alert, SMS Bomb, Query API, Spam Database, and more.
 - [Notification Screening](Notification-Screening): how notification-based screening works, its architecture, and known limitations.
+- [Voicemail Notification](Voicemail-Notification): block spam voicemails by checking the number in a voicemail app's notification, not just real calls.
 - [Alerts](Alerts): the lightweight per-app/per-rule alert feature (sound/vibration/flashlight/screen-wake) for allowed screened notifications.
 - [Regex Workflow Templates](Regex-Workflow-Templates): community-contributed regex/workflow examples.
